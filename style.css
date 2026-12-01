@@ -140,7 +140,7 @@ a {
   color: #fff;
   text-decoration: none;
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: 1rem;
 }
 
 .logo img {
@@ -152,7 +152,7 @@ a {
 .nav-principal ul {
   list-style: none;
   display: flex;
-  gap: 0.25rem;
+  gap: 0.15rem;
   padding: 0.25rem;
   border-radius: 14px;
   background: rgb(255, 255, 255, 0.16);
@@ -167,20 +167,23 @@ a {
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  gap: 0.4rem;
+  gap: 0.3rem;
   padding: 0.55rem 0.6rem;
   border-radius: 10px;
   color: #fff;
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   white-space: nowrap;
   transition: background 0.2s, color 0.2s;
+  padding-left: 0.4rem;
+  padding-right: 0.4rem;
 }
 
 .nav-principal .icone {
   width: 1.15em;
   height: 1.15em;
+  display: none;
 }
 
 .nav-principal a:hover {
@@ -287,7 +290,7 @@ a {
 }
 
 .titulo-pagina h1 {
-  font-size: 1.9rem;
+  font-size: 1.5rem;
   color: #5b21b6;
 }
 
@@ -409,6 +412,8 @@ a {
   background: #fff;
   border-color: #fff;
   color: #5b21b6;
+  width: 100%;
+  text-align: center;
 }
 
 .hero .botao:hover {
@@ -570,6 +575,7 @@ a {
   justify-content: center;
   gap: 0.75rem;
   margin-top: 0.5rem;
+  width: 100%;
 }
 
 /* Galeria: busca */
@@ -590,7 +596,7 @@ a {
 }
 
 .busca h1 {
-  font-size: 1.7rem;
+  font-size: 1.5rem;
   line-height: 1.2;
 }
 
@@ -1693,47 +1699,78 @@ a {
 
 /* Responsividade, abordagem mobile first: O celular usa o limite de 767px (max-width), o tablet começa logo depois, com
    min-width: 768px, e o desktop começa em 1025px */
-@media (max-width: 767px) {
+.chamada-botoes .botao {
+  flex: 1 1 100%;
+}
+.chamada-botoes .botao {
+  text-align: center;
+}
+.barra-luta .botao-texto {
+  padding-inline: 0.4rem;
+}
+.barra-luta .botao-texto {
+  font-size: 0.85rem;
+}
+.controle-volume span {
+  position: absolute;
+}
+.controle-volume span {
+  width: 1px;
+}
+.controle-volume span {
+  height: 1px;
+}
+.controle-volume span {
+  overflow: hidden;
+}
+.controle-volume span {
+  clip-path: inset(50%);
+}
+.controle-volume span {
+  white-space: nowrap;
+}
+.golpe-classe {
+  display: none;
+}
+.golpe .selo-tipo {
+  padding: 0.05rem 0.5rem;
+}
+.golpe .selo-tipo {
+  font-size: 0.7rem;
+}
+@media (min-width: 768px) {
   .logo {
-    font-size: 1rem;
+    font-size: 1.1rem;
   }
-
-  /* No celular o nav fica só com texto, para os 4 links e o botão de pausar caberem na linha */
   .nav-principal .icone {
-    display: none;
+    display: inline;
   }
-
   .nav-principal ul {
-    gap: 0.15rem;
+    gap: 0.25rem;
   }
-
   .nav-principal a {
-    gap: 0.3rem;
-    padding-left: 0.4rem;
-    padding-right: 0.4rem;
-    font-size: 0.8rem;
+    gap: 0.4rem;
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    font-size: 0.85rem;
   }
-
-  /* Botões grandes e fáceis de tocar no celular */
   .hero .botao {
-    width: 100%;
-    text-align: center;
+    width: auto;
+    text-align: inherit;
   }
-
   .chamada-botoes {
-    width: 100%;
+    width: auto;
   }
-
   .chamada-botoes .botao {
-    flex: 1 1 100%;
-    text-align: center;
+    flex: 0 1 auto;
+    text-align: inherit;
   }
-
-  .titulo-pagina h1,
+  .titulo-pagina h1 {
+    font-size: 1.9rem;
+  }
   .busca h1 {
-    font-size: 1.5rem;
+    font-size: 1.7rem;
   }
-
 }
 
 /* Responsividade: tablet (768px) */
@@ -3260,23 +3297,27 @@ html.lenis body {
 .comandos {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  padding: 0.75rem;
+  gap: 0.35rem;
+  padding: 0.5rem;
   border: 3px solid #ddd6fe;
   border-radius: 20px;
   background: #fff;
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  box-shadow: 0 -10px 24px rgb(46, 16, 101, 0.22);
 }
 
 .pergunta {
   color: #2e1065;
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 700;
 }
 
 .golpes {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.6rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
   list-style: none;
 }
 
@@ -3286,8 +3327,8 @@ html.lenis body {
   flex-direction: column;
   gap: 0.15rem;
   width: 100%;
-  min-height: 56px;
-  padding: 0.4rem 0.6rem 0.4rem 2.2rem;
+  min-height: 0;
+  padding: 0.35rem 0.5rem;
   border: 2px solid #c4b5fd;
   border-radius: 14px;
   background: #f5f3ff;
@@ -3318,7 +3359,7 @@ html.lenis body {
   position: absolute;
   top: 0.45rem;
   left: 0.6rem;
-  display: inline-flex;
+  display: none;
   align-items: center;
   justify-content: center;
   width: 1.4rem;
@@ -3334,16 +3375,20 @@ html.lenis body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.25rem;
 }
 
 .golpe-nome {
   font-weight: 700;
+  font-size: 0.85rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .golpe-detalhes {
   color: #5b5480;
-  font-size: 0.85rem;
+  font-size: 0.75rem;
 }
 
 .fim-botoes,
@@ -3889,8 +3934,9 @@ html.lenis body {
 .dica {
   padding: 0.05rem 0.55rem;
   border-radius: 999px;
-  font-size: 0.72rem;
+  font-size: 0.65rem;
   font-weight: 700;
+  padding-inline: 0.4rem;
 }
 
 .dica-super {
@@ -3957,9 +4003,9 @@ html.lenis body {
 /* Música: botão e volume */
 .controle-musica {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 0.25rem 1rem;
+  gap: 0.25rem;
 }
 
 .controle-volume {
@@ -3973,7 +4019,7 @@ html.lenis body {
 }
 
 .controle-volume input {
-  width: 110px;
+  width: 80px;
   accent-color: #6d28d9;
 }
 
@@ -4436,8 +4482,8 @@ html.lenis body {
 
 .hero-ataque {
   position: absolute;
-  top: 40%;
-  left: 20%;
+  top: 30%;
+  left: 24%;
   z-index: 3;
   width: 56px;
   height: 56px;
@@ -4477,18 +4523,19 @@ html.lenis body {
 
 .hero-impacto {
   position: absolute;
-  top: 38%;
-  right: 4%;
+  top: auto;
+  right: 50%;
   z-index: 3;
   width: 120px;
   height: 120px;
-  margin: -60px -60px 0 0;
+  margin: 0 -60px 0 0;
   border: 4px solid #f9a8d4;
   border-radius: 50%;
   background: radial-gradient(circle, rgb(255, 255, 255, 0.85) 0%, rgb(167, 139, 250, 0.5) 40%, transparent 70%);
   opacity: 0;
   pointer-events: none;
   animation: hero-impacto 0.7s ease-out 1.1s backwards;
+  bottom: 8%;
 }
 
 @keyframes hero-ataque {
@@ -4576,20 +4623,6 @@ html.lenis body {
   }
 }
 
-@media (max-width: 767px) {
-  /* No celular o Mewtwo fica embaixo do texto: a esfera sobe em vez de ir para a esquerda */
-  .hero-ataque {
-    top: 30%;
-    left: 24%;
-  }
-
-  .hero-impacto {
-    top: auto;
-    right: 50%;
-    bottom: 8%;
-    margin: 0 -60px 0 0;
-  }
-
   @keyframes hero-ataque {
     0% {
       transform: translate(0, 0) scale(0);
@@ -4615,6 +4648,18 @@ html.lenis body {
       transform: translate(-24px, -330px) scale(2);
       opacity: 0;
     }
+  }
+
+@media (min-width: 768px) {
+  .hero-ataque {
+    top: 40%;
+    left: 20%;
+  }
+  .hero-impacto {
+    top: 38%;
+    right: 4%;
+    bottom: auto;
+    margin: -60px -60px 0 0;
   }
 }
 
@@ -4713,10 +4758,10 @@ html.lenis body {
 
 .barra-luta {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0 1rem;
+  gap: 0.25rem;
 }
 
 .registro-bloco {
@@ -4725,17 +4770,16 @@ html.lenis body {
   gap: 0.5rem;
 }
 
-@media (max-width: 999px) {
-  /* Em telas estreitas os comandos ficam grudados embaixo: dá para rolar o registro sem perder os golpes */
+@media (min-width: 1025px) {
   .comandos {
-    position: sticky;
-    bottom: 0;
-    z-index: 5;
-    box-shadow: 0 -10px 24px rgb(46, 16, 101, 0.22);
+    position: static;
+    bottom: auto;
+    z-index: auto;
+    box-shadow: none;
   }
 }
 
-@media (min-width: 1000px) {
+@media (min-width: 1025px) {
   /* Telas largas: a cena à esquerda e, ao lado dela, os golpes e o registro (nada abaixo da dobra) */
   .luta {
     display: grid;
@@ -4828,93 +4872,74 @@ html.lenis body {
 }
 
 /* Celulares e telas estreitas: golpes em 2 colunas e controles numa linha só, para a cena aparecer junto com os comandos */
-@media (max-width: 999px) {
+@media (min-width: 1025px) {
   .golpes {
-    grid-template-columns: 1fr 1fr;
-    gap: 0.4rem;
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
   }
-
-  .golpe {
-    padding-right: 0.45rem;
-  }
-
-  .golpe-nome {
-    font-size: 0.9rem;
-  }
-
   .golpe-detalhes {
-    font-size: 0.75rem;
-  }
-
-  .barra-luta {
-    flex-wrap: nowrap;
-    gap: 0.25rem;
-  }
-
-  .barra-luta .botao-texto {
-    padding-inline: 0.4rem;
     font-size: 0.85rem;
   }
-
+  .barra-luta {
+    flex-wrap: wrap;
+    gap: 0 1rem;
+  }
+  .barra-luta .botao-texto {
+    padding-inline: 0.75rem;
+    font-size: 0.9rem;
+  }
   .controle-musica {
-    flex-wrap: nowrap;
-    gap: 0.25rem;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
   }
-
   .controle-volume span {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
   }
-
   .controle-volume input {
-    width: 80px;
+    width: 110px;
   }
 }
 
 /* Ainda mais compacto no celular: a cena precisa aparecer inteira acima dos golpes */
-@media (max-width: 999px) {
-  .golpe-tecla,
-  .golpe-classe {
-    display: none;
-  }
-
-  .golpe {
-    min-height: 0;
-    padding: 0.35rem 0.5rem;
-  }
-
-  .golpe-topo {
-    gap: 0.25rem;
-  }
-
+@media (min-width: 1025px) {
   .golpe-nome {
-    overflow: hidden;
-    font-size: 0.85rem;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    font-size: inherit;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
   }
-
+  .golpe-tecla {
+    display: inline-flex;
+  }
+  .golpe-classe {
+    display: inline;
+  }
+  .golpe {
+    min-height: 56px;
+    padding: 0.4rem 0.6rem 0.4rem 2.2rem;
+  }
+  .golpe-topo {
+    gap: 0.5rem;
+  }
   .golpe .selo-tipo {
-    padding: 0.05rem 0.5rem;
-    font-size: 0.7rem;
+    padding: 0.15rem 0.75rem;
+    font-size: 0.8rem;
   }
-
   .dica {
-    padding-inline: 0.4rem;
-    font-size: 0.65rem;
+    padding-inline: 0.55rem;
+    font-size: 0.72rem;
   }
-
   .comandos {
-    gap: 0.35rem;
-    padding: 0.5rem;
+    gap: 0.5rem;
+    padding: 0.75rem;
   }
-
   .pergunta {
-    font-size: 0.9rem;
+    font-size: 1rem;
   }
 }
 
@@ -4982,12 +5007,15 @@ html.lenis body {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
+  flex-direction: column;
+  width: 100%;
 }
 
 .hero .botao-contorno {
   border-color: #fff;
   background: rgb(255, 255, 255, 0.08);
   color: #fff;
+  text-align: center;
 }
 
 .hero .botao-contorno:hover {
@@ -4999,13 +5027,12 @@ html.lenis body {
   animation-delay: 1.92s;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   .hero-botoes {
-    flex-direction: column;
-    width: 100%;
+    flex-direction: row;
+    width: auto;
   }
-
   .hero .botao-contorno {
-    text-align: center;
+    text-align: inherit;
   }
 }
