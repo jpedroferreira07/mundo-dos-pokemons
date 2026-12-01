@@ -10,7 +10,7 @@
     "lint:css": "stylelint style.css",
     "lint:js": "eslint .",
     "test": "node --test \"testes/*.test.mjs\"",
-    "teste:a11y": "start-server-and-test devhttp://localhost:8080 pa11y-ci",
+    "teste:a11y": "start-server-and-test dev http://localhost:8080 pa11y-ci",
     "teste:lighthouse": "lhci autorun",
     "verificar:projeto": "node scripts/verificar-projeto.mjs",
     "url": "node scripts/definir-url.mjs",
