@@ -59,6 +59,12 @@ Depois abra http://localhost:8080.
 
 `aria-current`, avisos em região live, botões com `aria-pressed`, foco gerenciado em diálogos e remoções, alvos de toque de 44px, `<noscript>` e contraste AA. Canonical, Open Graph, Twitter Cards, JSON-LD, `robots.txt`, `sitemap.xml` e página 404.
 
+## Próximos passos
+
+O projeto continua em evolução. O próximo passo planejado é:
+
+1. **Criar um modo online na arena de batalha** do site, para jogar contra amigos em outros dispositivos.
+
 ## Estrutura
 
 ```
